@@ -1,5 +1,5 @@
 
-# Audio Converter — Privacy Policy
+# PicFormat Audio Converter — Privacy Policy
 
 - **Effective:** August 29, 2026
 - **Applies to:** all versions of the app
@@ -12,11 +12,11 @@
 - **Ads or tracking:** None
 - **Network connection:** Not used
 
-Audio Converter converts photos between file formats entirely on your device. This policy is short because there isn't much to disclose: the app has no server, no account system, and no way to send anything anywhere.
+PicFormat Audio Converter converts photos between file formats entirely on your device. This policy is short because there isn't much to disclose: the app has no server, no account system, and no way to send anything anywhere.
 
 ## 1. Information we collect
 
-None. Audio Converter does not collect, transmit, or store any personal data, usage data, or analytics — not on our servers, because we don't have any, and not through any third-party service, because none is integrated into the app. There is no code in the app capable of making a network connection.
+None. PicFormat Audio Converter does not collect, transmit, or store any personal data, usage data, or analytics — not on our servers, because we don't have any, and not through any third-party service, because none is integrated into the app. There is no code in the app capable of making a network connection.
 
 ## 2. How your files are handled
 
@@ -32,11 +32,11 @@ Importing from and saving to the Files app uses Apple's standard system file pic
 
 ## 5. Third parties
 
-Audio Converter does not integrate any third-party analytics, advertising, or tracking software of any kind, and shares no data with any third party — because the app never transmits data anywhere in the first place.
+PicFormat Audio Converter does not integrate any third-party analytics, advertising, or tracking software of any kind, and shares no data with any third party — because the app never transmits data anywhere in the first place.
 
 ## 6. Children's privacy
 
-Audio Converter is not directed at children and does not knowingly collect information from anyone, of any age — the app has no mechanism to collect information from any user at all.
+PicFormat Audio Converter is not directed at children and does not knowingly collect information from anyone, of any age — the app has no mechanism to collect information from any user at all.
 
 ## 7. Sharing
 
