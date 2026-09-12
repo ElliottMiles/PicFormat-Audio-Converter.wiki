@@ -1,6 +1,6 @@
 # PicFormat Audio Converter — Support
 
-PicFormat Audio Converter is a free, on-device iOS app for converting images between
+PicFormat Audio Converter is a free, on-device iOS app for converting files between
 formats (M4A, WAV, AIFF, depending on what
 your device supports). No account, no ads, no data collection — see the
 [Privacy Policy](https://github.com/ElliottMiles/PicFormat-Audio-Converter/wiki/Privacy-Policy)
@@ -14,7 +14,7 @@ The best way to reach the developer is through GitHub Issues:
 
 When reporting a bug, it helps to include:
 - Your iPhone or iPad model and iOS version
-- The image format you were converting from and to
+- The file format you were converting from and to
 - What you expected to happen, and what happened instead
 
 Or reach me directly through email:
